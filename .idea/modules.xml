@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/PedidosService/pedidos-service.iml" filepath="$PROJECT_DIR$/PedidosService/pedidos-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RoteirizacaoService/roteirizacao-service.iml" filepath="$PROJECT_DIR$/RoteirizacaoService/roteirizacao-service.iml" />
+    </modules>
+  </component>
+</project>
